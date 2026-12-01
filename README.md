@@ -79,3 +79,10 @@ Regression, KNN, and Decision Tree each reached 0.933 test accuracy. These
 scores summarize this small dataset and one held-out split; the cross-validation
 spread is reported in `results/model_comparison.csv` to show variation across
 training folds.
+
+
+
+
+
+
+By Sedra & Hanin
